@@ -1,1 +1,1 @@
-მას შემდე რაც დავაინსტალირებთ Postman-ს აუცილებელია დავაიმპორტოთ [buymeacoffee-ზე](https://www.buymeacoffee.com/valdo/e/175804) საიტზე შეძენილი JSON
+მას შემდე რაც დავაინსტალირებთ [Postman-ს](https://www.postman.com/downloads/) აუცილებელია დავაიმპორტოთ [buymeacoffee-ზე](https://www.buymeacoffee.com/valdo/e/175804) საიტზე შეძენილი JSON
